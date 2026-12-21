@@ -213,7 +213,10 @@ def create_app() -> FastAPI:
             "http://localhost:5173",    # Vite dev server (local)
             "http://localhost:3000",
             "http://127.0.0.1:5173",
-            "http://192.168.30.122:5173",  # Network access for other devices on same WiFi
+            "http://192.168.1.10:5173",    # Network access on actual WiFi IP
+            "http://localhost:8000",       # Backend on localhost
+            "http://127.0.0.1:8000",
+            "http://192.168.1.10:8000",    # Backend on network
         ],
         # Allow any *.ngrok-free.app subdomain so the frontend ngrok tunnel
         # is always permitted regardless of which URL it was assigned.
